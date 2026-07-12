@@ -1,0 +1,15 @@
+{
+  "name": "Focus Beast \u2014 Pomodoro Timer & App Blocker",
+  "short_name": "Focus Beast",
+  "description": "A gamified Pomodoro timer that blocks distracting apps, rewards focus with XP and streaks, and helps you build real discipline.",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b0b0b",
+  "theme_color": "#0b0b0b",
+  "icons": [
+    { "src": "favicon/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "favicon/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "favicon/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
